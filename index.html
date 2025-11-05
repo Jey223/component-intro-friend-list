@@ -18,23 +18,9 @@
       <h1>FriendList</h1>
     </header>
     <section id="app">
-      <ul v-for="friend in friends">
-        <li>
-          <h2>{{friend.name}}</h2>
-          <button @click="toggleDetails">Show Details</button>
-          <ul v-if="toggleFriendDetails">
-            <li><strong>Phone:</strong> {{friend.phone}}</li>
-            <li><strong>Email:</strong> {{friend.email}}</li>
-          </ul>
-        </li>
-        <!-- <li>
-          <h2>Julie Jones</h2>
-          <button>Show Details</button>
-          <ul>
-            <li><strong>Phone:</strong> 09876 543 221</li>
-            <li><strong>Email:</strong> julie@localhost.com</li>
-          </ul>
-        </li> -->
+      <ul>
+        <friend-contact></friend-contact>
+        <friend-contact></friend-contact>
       </ul>
     </section>
   </body>
